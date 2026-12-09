@@ -1,21 +1,21 @@
-# عمر أحمد عباس
+# Omar Ahmed Abbas
 
-مطوّر ويب — أبني تطبيقات ويب كاملة، من الواجهة لحد قاعدة البيانات.
+Web developer — I build complete web applications, from the interface down to the database.
 
-**الستاك:** HTML · CSS · JavaScript · React · Bootstrap · Tailwind · Node.js · PHP / Laravel · MySQL · Python
+**Stack:** HTML · CSS · JavaScript · React · Bootstrap · Tailwind · Node.js · PHP / Laravel · MySQL · Python
 
-**كمان بشتغل على:** Photoshop · Illustrator · InDesign · Premiere (تصميم ومونتاج)
+**Also working with:** Photoshop · Illustrator · InDesign · Premiere (design and video editing)
 
-## مشروعي الأساسي
+## Main project
 
-**نظام حجز وإدارة عيادة** — تطبيق Laravel كامل بواجهة عربية RTL: حجز أونلاين للمرضى، لوحة إدارة، تقويم أطباء، روشتة إلكترونية، تقارير، وصلاحيات منفصلة لكل دور (مالك / مدير / سكرتير / دكتور).
+**Clinic booking and management system** — a complete Laravel application with an Arabic RTL interface: online patient booking, an admin dashboard, a doctor calendar, e-prescriptions, reports, and separate permissions for each role (owner / manager / receptionist / doctor).
 
-الكود في ريبو خاص — متاح للعرض على الطلب.
+The code is in a private repository — available for review on request.
 
-## تواصل
+## Contact
 
-- إيميل: omar4070q@gmail.com
+- Email: omar4070q@gmail.com
 
 ---
 
-<sub>Web developer — Laravel, PHP, React, MySQL. Full web apps with Arabic RTL interfaces.</sub>
+<div dir="rtl">عمر أحمد عباس — مطوّر ويب. أبني تطبيقات ويب كاملة بواجهة عربية.</div>
