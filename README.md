@@ -15,7 +15,3 @@ The code is in a private repository — available for review on request.
 ## Contact
 
 - Email: omar4070q@gmail.com
-
----
-
-<div dir="rtl">عمر أحمد عباس — مطوّر ويب. أبني تطبيقات ويب كاملة بواجهة عربية.</div>
